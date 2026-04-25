@@ -1,0 +1,4 @@
+# Rovo Dev: Map Shift+Enter to send ESC+CR for multiline input
+keybind = shift+enter=text:\x1b\r
+
+theme = Square
